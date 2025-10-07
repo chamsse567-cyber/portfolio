@@ -1,0 +1,61 @@
+
+body{
+background-color:white;
+
+
+
+}
+.card{ 
+padding: 10px;
+display: grid;
+
+}
+
+
+strong{
+    padding-left: 20%;
+    font-size:x-large;
+    
+}
+
+
+
+div{
+  
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10vh;
+     max-width: 900px;
+      margin: 0 auto 60px;
+      padding-left: 5%;
+      
+    
+} 
+
+
+ p{
+    font-size: small;
+    
+}
+ 
+.foi1{
+    margin-top: 10%;
+    padding: 20%; 
+    background-color: dodgerblue;
+    
+}
+.foi2{
+    margin-bottom: 10%;
+    padding: 20%;
+    background-color: rgb(135, 158, 222);
+}
+button{
+    font-size: medium;
+    font-style: oblique;
+     color: azure;
+}
+
+
+
+
+

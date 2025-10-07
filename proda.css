@@ -1,0 +1,49 @@
+body{
+    display: flex;
+     height: 100vh;
+        align-items: center;
+            justify-content:  center;
+}
+
+
+    
+
+
+article{
+    background-color: rgb(3, 59, 9);
+    width: 200px;
+    height: 200px; 
+    font-size: 10%;
+    border-radius: 10px;
+    justify-content: baseline;
+}
+#pree{
+ border: ;
+
+}
+.khdr{
+    font-size: 50%;
+}
+    
+
+    
+
+button{
+    background-color: rgb(21, 177, 10);
+}
+#colo{background-color: rgb(193, 216, 202);
+
+}
+.bu{
+    background-color: gainsboro;
+border-radius: 1%;
+padding-right: 50%;
+margin-top: 20px ;
+}
+body{
+    display: flex;
+    flex-direction: row;
+} 
+
+
+
